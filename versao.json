@@ -1,9 +1,8 @@
 {
-  "versao": "2.2.5",
+  "versao": "2.2.6",
   "data": "2026-11-29",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Assembleia mista ou por videoconferência (artigo 1.º-A do Decreto-Lei n.º 268/94, aditado pela Lei n.º 8/2022): nos Dados da Reunião, o formato (presencial, misto ou só por meios telemáticos), a plataforma e o link, que entram na convocatória; na ata, a frase do formato, a marca \"À distância\" nas presenças (conta para o quórum; na lista de presenças sai \"participou à distância\" no lugar da assinatura) e o consentimento para email declarado de viva voz por quem participou à distância.",
-    "Lista de presenças sem linhas sobrepostas: quando a lista passava de página, uma linha podia ficar por cima do título repetido (desde a 2.2.3); a última linha de cada página continua sem tocar no rodapé."
+    "Lista de presenças mais arrumada: quem participou à distância tem \"por videoconferência\" no lugar da assinatura, numa só linha (o texto anterior partia-se em duas e alargava a linha)."
   ]
 }
