@@ -1,21 +1,9 @@
 {
-  "versao": "2.2.2",
+  "versao": "2.2.3",
   "data": "2026-11-29",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Preparação da assembleia: em Assembleia e avisos, o rascunho da reunião feito com antecedência — os pontos (questões a tratar, proposta, votação, documentos), as tarefas com data-limite e notas; passa os pontos para a convocatória e as propostas para o texto da ata; imprime-se como documento de trabalho.",
-    "Consentimento para email na própria ata: no editor da ata, o separador \"📧 Email (consentimentos)\" — as frações que aceitaram, cada uma, o email, com o endereço; o parágrafo vai ou não para o texto da ata (\"Incluir na ata\") e, ao fechar a ata, os consentimentos ficam registados.",
-    "Carta do seguro já preenchida: com os dados do seguro registados (próprio ou da apólice do condomínio), a carta sai com eles preenchidos, para o condómino confirmar ou corrigir.",
-    "Seguro coletivo do prédio: na janela do seguro contra incêndio, a opção \"a apólice do condomínio cobre todas as frações\" (seguradora, apólice, validade) — deixa de ser preciso pedir comprovativos; as frações com seguro próprio continuam a registar-se à parte.",
-    "Consentimento para email registado na ata: \"📜 Registar pela ata…\" regista de uma vez as frações que o declararam na assembleia e dá o texto para colar na ata (o consentimento é de cada condómino, não uma votação).",
-    "Informação sobre proteção de dados (RGPD): a folha que cada condómino deve receber (quem trata os dados, para quê, por quanto tempo e os direitos), geral ou por fração, e o registo de a quem foi entregue.",
-    "Consentimento para comunicações por email: em Condomínio → 📧 Consentimentos para email, quem aceitou receber convocatórias e atas por email (art. 1432.º), com a data e a forma, e a declaração preenchida para cada condómino assinar. Ao enviar por email, as frações sem consentimento aparecem marcadas.",
-    "Carta de interpelação: na Cobrança de dívidas, o último aviso antes do tribunal, por carta registada — a dívida com os juros, o prazo para pagar, o IBAN e a ação executiva com a ata como título.",
-    "Seguro contra incêndio das frações: em Condomínio → 🔥 Seguro contra incêndio das frações, o comprovativo de cada fração (art. 1429.º) — seguradora, apólice, validade — e a carta a pedi-lo, com uma parte para devolver preenchida; as apólices a caducar aparecem em Prazos e alertas.",
-    "Relatório de contas mais curto: sem a página do índice e sem os Documentos entregues; o rodapé de cada página diz \"Página X de Y\" (também nas atas).",
-    "Passagem de funções: os Documentos entregues passam a Passagem de funções (menu Documentos), com o Auto de entrega — a lista, os saldos das contas e da Caixa à data e as assinaturas do administrador cessante e do novo —, que se imprime à parte.",
-    "Email no executável novo: o envio com a barra de progresso já não depende de uma thread do Qt.",
-    "Aviso de versão nova logo ao abrir: o programa procura versões novas sempre que abre (antes, uma vez por dia — uma versão publicada logo a seguir a uma verificação só aparecia no dia seguinte) e a verificação já não depende de uma thread do Qt, que no executável novo podia não avisar.",
-    "Autorização para instalação em parte comum: nos Contratos e acordos, o modelo da autorização do condomínio, aprovada em assembleia, para um condómino instalar antenas, ar condicionado na fachada, painéis ou coletores solares no telhado, chaminés, toldos, fechos de varanda ou outra obra (a indicar) — com as condições, os encargos, a responsabilidade e a remoção."
+    "Atas e relatório sem a última linha cortada: na impressão página a página, a mudança de página e o corte usam a mesma medida — a última linha da página já não pode entrar na faixa do rodapé (\"Página X de Y\"), em nenhuma impressora.",
+    "Declaração de consentimento para email sem ir à assembleia: a declaração para o condómino assinar e devolver sai preenchida (nome, NIF, fração, email) ou em branco, e diz como a devolver (em mão, na caixa do correio ou por email); na ata seguinte, \"Marcar as declarações assinadas\" junta-as ao parágrafo da ata."
   ]
 }
