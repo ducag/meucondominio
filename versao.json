@@ -1,9 +1,8 @@
 {
-  "versao": "2.2.3",
+  "versao": "2.2.4",
   "data": "2026-11-29",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Atas e relatório sem a última linha cortada: na impressão página a página, a mudança de página e o corte usam a mesma medida — a última linha da página já não pode entrar na faixa do rodapé (\"Página X de Y\"), em nenhuma impressora.",
-    "Declaração de consentimento para email sem ir à assembleia: a declaração para o condómino assinar e devolver sai preenchida (nome, NIF, fração, email) ou em branco, e diz como a devolver (em mão, na caixa do correio ou por email); na ata seguinte, \"Marcar as declarações assinadas\" junta-as ao parágrafo da ata."
+    "Procuração com consentimento para email: nas Procurações, o tipo \"Representação, voto e consentimento para email\" — o condómino no estrangeiro ou doente dá ao procurador poderes expressos para aceitar, na assembleia, o email em seu nome (com o endereço); na ata, a fração representada aparece no parágrafo do email por intermédio do procurador, com a procuração anexa."
   ]
 }
