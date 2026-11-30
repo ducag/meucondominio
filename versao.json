@@ -1,11 +1,8 @@
 {
-  "versao": "2.2.7",
-  "data": "2026-11-29",
+  "versao": "2.2.8",
+  "data": "2026-11-30",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Documentos sem cores de fundo: o relatório de contas, as atas, as convocatórias, os avisos, as declarações, os recibos, as folhas da limpeza e os restantes documentos saem sem fundos de cor — poupa tinta e lê-se bem impresso a preto e branco; o texto que era branco (os cabeçalhos das tabelas) passa a azul-escuro.",
-    "Total de páginas na capa: a capa do relatório diz quantas páginas tem (\"Este relatório tem 12 páginas.\"), o mesmo total do \"Página X de Y\" do rodapé.",
-    "Capa \"Documento\" numa só folha: com o logótipo, passava para uma segunda folha; os espaços foram reduzidos.",
-    "Sem \"-0,00 €\": um valor zero já não aparece com o sinal menos no relatório."
+    "Saldo inicial dentro da tabela: no Diário de Caixa e na Conta à Ordem, o saldo inicial passa a ser a primeira linha da tabela (na Conta, uma por conta e o total) — no ano de abertura escreve-se com um duplo clique; os quadros de cima saem. Aparece também na lista em PDF, na impressão e nos diários do relatório de contas."
   ]
 }
