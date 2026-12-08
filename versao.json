@@ -1,8 +1,9 @@
 {
-  "versao": "2.2.8",
-  "data": "2026-11-30",
+  "versao": "2.2.9",
+  "data": "2026-12-08",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Saldo inicial dentro da tabela: no Diário de Caixa e na Conta à Ordem, o saldo inicial passa a ser a primeira linha da tabela (na Conta, uma por conta e o total) — no ano de abertura escreve-se com um duplo clique; os quadros de cima saem. Aparece também na lista em PDF, na impressão e nos diários do relatório de contas."
+    "Procurador do representante: na ata (Presenças) e na Lista de Presenças há a coluna \"Procurador\" — o representante da fração também se pode fazer representar por procuração. Quem assina a lista é o procurador e o fim da ata diz \"mediante procuração do representante …\".",
+    "Relatório para os condóminos mais curto: a versão \"Para os condóminos\" deixa de levar as Dívidas e o Mapa das quotas do Balancete — as Comparticipações já mostram o que cada um pagou e deve (a versão completa continua com tudo)."
   ]
 }
