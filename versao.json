@@ -1,10 +1,9 @@
 {
-  "versao": "2.2.11",
+  "versao": "2.2.12",
   "data": "2026-12-12",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Prestação de Contas da Administração (Assembleia e avisos, e Relatórios): a cábula do administrador para a assembleia, só para a administração, em PDF A4 ao alto e à parte do Relatório de contas. Tem o ano em números, os objetivos e o seu estado, o orçamento previsto e realizado, a cobrança, o orçamento seguinte, as obras (com o custo), a manutenção, a limpeza, as ocorrências, os avisos a condóminos, os contratos novos, os prazos do ano seguinte, as propostas (da administração ou de um condómino) e as observações. Junta o Guião da Assembleia: quórum, maiorias, a ordem de trabalhos ponto a ponto, o que lembrar, as dívidas por fração, o que levar e a folha de presenças e votos. Por email, só para o próprio administrador.",
-    "Avisos a condóminos: registo dos avisos feitos (ex.: calçado no patamar, objetos nas partes comuns, reparar a chaminé), com o estado; os por cumprir voltam no ano seguinte e entram no Guião.",
-    "Intervenções com custo: novo campo Custo (opcional), na tabela e no PDF com o total; a ocorrência passada para as Intervenções leva o custo."
+    "Pesquisa com sugestões (Recibos, Caixa e Conta à Ordem): ao escrever umas letras (ex.: \"pedr\", \"limp\"), propõe os nomes completos dos condóminos, representantes, categorias e fornecedores (\"Pedro Ribeiro\", \"Limpezas\"), para a lista impressa sair com o nome inteiro.",
+    "Tratamento formal: as janelas, mensagens, a ajuda (F1) e o manual passam a tratar o utilizador na 3.ª pessoa (\"Escolha a fração\", \"Pode alterar o texto\"), em vez de \"tu\"."
   ]
 }
