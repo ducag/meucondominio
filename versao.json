@@ -1,9 +1,9 @@
 {
-  "versao": "2.2.9",
-  "data": "2026-12-08",
+  "versao": "2.2.10",
+  "data": "2026-12-12",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Procurador do representante: na ata (Presenças) e na Lista de Presenças há a coluna \"Procurador\" — o representante da fração também se pode fazer representar por procuração. Quem assina a lista é o procurador e o fim da ata diz \"mediante procuração do representante …\".",
-    "Relatório para os condóminos mais curto: a versão \"Para os condóminos\" deixa de levar as Dívidas e o Mapa das quotas do Balancete — as Comparticipações já mostram o que cada um pagou e deve (a versão completa continua com tudo)."
+    "Lista de recibos sem os anulados: a Lista em PDF, a impressão e o envio por email deixam de mostrar os recibos anulados (continuam no Livro de Recibos, no ecrã).",
+    "Capa com logótipo numa só página: o logótipo passa a ser reduzido ao tamanho que cabe na capa (antes saía no tamanho original e a capa ficava com 2 páginas); na capa Documento fica à direita de \"Contas\" e do ano."
   ]
 }
