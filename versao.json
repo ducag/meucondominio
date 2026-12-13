@@ -1,9 +1,10 @@
 {
-  "versao": "2.2.12",
-  "data": "2026-12-12",
+  "versao": "2.2.13",
+  "data": "2026-12-13",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Pesquisa com sugestões (Recibos, Caixa e Conta à Ordem): ao escrever umas letras (ex.: \"pedr\", \"limp\"), propõe os nomes completos dos condóminos, representantes, categorias e fornecedores (\"Pedro Ribeiro\", \"Limpezas\"), para a lista impressa sair com o nome inteiro.",
-    "Tratamento formal: as janelas, mensagens, a ajuda (F1) e o manual passam a tratar o utilizador na 3.ª pessoa (\"Escolha a fração\", \"Pode alterar o texto\"), em vez de \"tu\"."
+    "Pasta dos documentos arrumada por subpastas — ao guardar um PDF, a janela já abre na subpasta certa (criada quando não existe): Condóminos\\<nome> para recibos, extratos, cartas, acordos, declarações e procurações de um condómino (e para as listas pesquisadas pelo nome dele); Relatórios, Assembleias, Avisos e cartas, Contratos, Excel e Cópias de segurança para o resto.",
+    "Caixa e Conta à Ordem: colunas à medida — a coluna ID deixou de ficar larga (as linhas do mês e dos saldos não contam para a largura); as colunas de números ficam justas e o espaço que sobra vai para as de texto (Descrição, Categoria, Descritivo, Conta), também quando se muda o tamanho da janela.",
+    "Abrir o PDF guardado: ao guardar em PDF a Prestação de Contas, a preparação da assembleia, a carta de cobrança, os documentos de condóminos e o auto de entrega, o programa pergunta se quer abrir o ficheiro."
   ]
 }
