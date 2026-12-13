@@ -1,10 +1,12 @@
 {
-  "versao": "2.2.13",
+  "versao": "2.2.14",
   "data": "2026-12-13",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Pasta dos documentos arrumada por subpastas — ao guardar um PDF, a janela já abre na subpasta certa (criada quando não existe): Condóminos\\<nome> para recibos, extratos, cartas, acordos, declarações e procurações de um condómino (e para as listas pesquisadas pelo nome dele); Relatórios, Assembleias, Avisos e cartas, Contratos, Excel e Cópias de segurança para o resto.",
-    "Caixa e Conta à Ordem: colunas à medida — a coluna ID deixou de ficar larga (as linhas do mês e dos saldos não contam para a largura); as colunas de números ficam justas e o espaço que sobra vai para as de texto (Descrição, Categoria, Descritivo, Conta), também quando se muda o tamanho da janela.",
-    "Abrir o PDF guardado: ao guardar em PDF a Prestação de Contas, a preparação da assembleia, a carta de cobrança, os documentos de condóminos e o auto de entrega, o programa pergunta se quer abrir o ficheiro."
+    "Contratos e acordos: o valor sai com o símbolo do euro e por extenso (\"1.250,00 € (mil duzentos e cinquenta euros)\"), em todos os modelos — escreva-o como quiser (1250, 1 250,00 €…). Na prestação de serviços, o valor vai para o preço.",
+    "Seguro das frações: o tipo de seguro (multirriscos, incêndio, multirriscos com recheio ou outro) no registo de cada fração, na apólice do condomínio, na lista e na carta do pedido do comprovativo, onde o condómino o assinala.",
+    "Lista de presenças em folha deitada (paisagem), com as colunas mais largas: os nomes compridos já não desfazem a tabela e a coluna da assinatura tem sempre espaço.",
+    "Recibos na Conta à Ordem e na Caixa sem traços pelo meio: \"Recibo 0019/2026 Ana Silva Quota de agosto de 2026\" (também nos já lançados).",
+    "Descritivo da Conta à Ordem: além dos condóminos, a lista tem os fornecedores, os textos já usados e os habituais (comissões, imposto do selo, limpeza…), com pesquisa ao escrever; um texto já usado propõe a mesma descrição e o mesmo tipo."
   ]
 }
