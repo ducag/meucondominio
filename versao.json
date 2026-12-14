@@ -1,12 +1,8 @@
 {
-  "versao": "2.2.14",
-  "data": "2026-12-13",
+  "versao": "2.2.15",
+  "data": "2026-12-14",
   "url": "https://drive.usercontent.google.com/download?id=1QZ6NSj6E5miApnxHToWAqKpGY5HAQUqE&export=download&confirm=t",
   "novidades": [
-    "Contratos e acordos: o valor sai com o símbolo do euro e por extenso (\"1.250,00 € (mil duzentos e cinquenta euros)\"), em todos os modelos — escreva-o como quiser (1250, 1 250,00 €…). Na prestação de serviços, o valor vai para o preço.",
-    "Seguro das frações: o tipo de seguro (multirriscos, incêndio, multirriscos com recheio ou outro) no registo de cada fração, na apólice do condomínio, na lista e na carta do pedido do comprovativo, onde o condómino o assinala.",
-    "Lista de presenças em folha deitada (paisagem), com as colunas mais largas: os nomes compridos já não desfazem a tabela e a coluna da assinatura tem sempre espaço.",
-    "Recibos na Conta à Ordem e na Caixa sem traços pelo meio: \"Recibo 0019/2026 Ana Silva Quota de agosto de 2026\" (também nos já lançados).",
-    "Descritivo da Conta à Ordem: além dos condóminos, a lista tem os fornecedores, os textos já usados e os habituais (comissões, imposto do selo, limpeza…), com pesquisa ao escrever; um texto já usado propõe a mesma descrição e o mesmo tipo."
+    "Orçamento — de onde vem a receita: a receita de uma quota extraordinária (obras…) já não aparece só somada no total. No quadro das quotas há o total das quotas, uma linha por cada receita extraordinária (ex.: \"Quota extraordinária «Obras do telhado» — prestações de 2026\") e o total da receita; o quadro da despesa esperada tem a linha \"Receitas extraordinárias\". No relatório do orçamento, o resumo executivo e o quadro \"Receita esperada\" mostram o mesmo detalhe."
   ]
 }
